@@ -9,7 +9,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![ScriptByAI](https://img.shields.io/badge/curated%20by-ScriptByAI-0f172a)](https://www.scriptbyai.com/)
 
-A directory of 504 Agent Skills and related tools for Claude Code, Codex, OpenClaw, Hermes Agent, and other compatible AI agents.
+A directory of 516 Agent Skills and related tools for Claude Code, Codex, OpenClaw, Hermes Agent, and other compatible AI agents.
 
 Most entries come from popular public GitHub repositories and are grouped by developer workflow. Stars show public attention, not safety; review scripts, permissions, compatibility, and maintenance before installing any skill.
 
@@ -146,7 +146,9 @@ Cleaner code changes matter here: smaller diffs, simpler structure, fewer unnece
 - [adhd](https://github.com/UditAkhourii/adhd) | ⭐ 4.5k - A skill for coding agents. Tree-of-thought with pruning, built on the Claude & Codex Agent SDK.
 - [Dimillian Skills](https://github.com/Dimillian/Skills) | ⭐ 4.0k - A collection of reusable development skills for Apple platforms, GitHub workflows, refactoring, diff review swarms, bug investigation swarms, code review, React performance work, and skill curation.
 - [agent-rules-books](https://github.com/ciembor/agent-rules-books) | ⭐ 3.1k - Book-derived programming rules for AI agents, covering architecture, refactoring, testing, and software design habits.
+- [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | ⭐ 2.6k - Breaks coding tasks into small components, uses model checking to verify their behavior and interactions, and asks a second AI model to review the work.
 - [agents-best-practices](https://github.com/DenisSergeevitch/agents-best-practices) | ⭐ 2.4k - Engineering and agent rules distilled from classic software books and best-practice guides.
+- [rederive](https://github.com/EricJujianZou/rederive) | ⭐ 1.9k - Asks how you would rebuild parts of a codebase so you can explain its design decisions yourself, whether you're reviewing AI-written code or learning an open-source project.
 - [kotlin-footguns](https://github.com/maxrave-dev/kotlin-footguns) | ⭐ 1.8k - Kotlin, Compose Multiplatform, and desktop JVM skills document production pitfalls, failure checks, and fixes. A companion scanner checks code changes against the documented traps.
 - [jsmastery-pro/skills](https://github.com/jsmastery-pro/skills) | ⭐ 1.6k - Development workflow skills for scoping, architecture, implementation, testing, review, and documentation.
 - [BeautifulRust](https://github.com/morganlinton/BeautifulRust) | ⭐ 1.4k - Three skills for writing, reviewing, and porting idiomatic Rust, with a Clippy configuration for enforcing code-quality rules.
@@ -193,6 +195,10 @@ This group is about layout judgment, interface polish, interaction quality, and 
 - [antialgorithm](https://github.com/mankidev/antialgorithm) | ⭐ 452 - Prompts Claude Code to explore less obvious names, concepts, posters, and interfaces before settling on a direction.
 - [MMForge](https://github.com/EunChae1110/mmforge-platform) | ⭐ 347 - Prototypes interactive game menus and HUD widgets from briefs or screenshots in a local canvas with demo data.
 - [Craft](https://github.com/diego3g/craft) | ⭐ 268 - Writes a design brief, designs screens and their UI states from your design system, and reviews the results in Paper, Pen, Figma, or HTML.
+- [gridlines](https://github.com/pritamux/gridlines) | ⭐ 267 - Draws vertical guides over an interface to spot misaligned elements and correct padding across sidebars, toolbars, panels, and tables.
+- [generate-icons](https://github.com/sergiobanhos/generate-icons) | ⭐ 215 - Draws SVG icon sets that match a project's design tokens and existing icons, with standalone SVGs and components for React, Vue, Svelte, or React Native.
+- [UX Pilot Frontend Design Skill](https://github.com/uxpilot-ai/frontend-design-skill) | ⭐ 196 - Drafts screens on an editable UX Pilot canvas, then implements the selected designs with the project's components and design tokens. Requires a UX Pilot account.
+- [UberDesigner Studio](https://github.com/bogdan239/uberdesigner-studio) | ⭐ 174 - Claude Code skill with a local visual editor that maps a site into selectable layers and saves edits to text, styles, and animation timing back to source files.
 
 ## Code Review Skills
 
@@ -390,8 +396,10 @@ Visual projects create architecture diagrams, slides, SVGs, Excalidraw boards, a
 - [Motion Prompt](https://github.com/showheyohtaki/motion-prompt) | ⭐ 2.3k - A multilingual prompt reference with animated examples for motion graphics, camera moves, and web effects.
 - [animate](https://github.com/cth9191/animate) | ⭐ 2.1k - Claude Code skill for procedural canvas animations, with story and storyboard reviews, reference-based styles, music synchronization, and MP4 export.
 - [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) | ⭐ 2k - Image, video, 3D, and audio generation skills for Higgsfield AI.
+- [papercraft](https://github.com/xikhar/papercraft) | ⭐ 2k - Agent skill for building games, interactive scenes, web pages, and animations in a pop-up paper style with folded shapes and layered shadows.
 - [nano-banana-pro-prompts-recommend-skill](https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill) | ⭐ 1.9k - Claude Code / Cursor skill to recommend from 6000+ Nano Banana Pro image prompts.
 - [motion-skills](https://github.com/iart-ai/motion-skills) | ⭐ 1.9k - Motion graphics and video skills for kinetic typography, data visualization, explainers, and short-form clips.
+- [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | ⭐ 1.9k - Creates launch films, product promos, and kinetic typography from a brand or website, with local HTML rendering and frame-by-frame checks.
 - [reanimate](https://github.com/NiazMorshed2007/reanimate) | ⭐ 1.8k - Claude Code skill for recreating animations from websites, recordings, GIFs, and Lottie files, with frame-by-frame timing and visual comparisons.
 - [female-portrait-director](https://github.com/liyue-aigc/female-portrait-director) | ⭐ 1.7k - Modular Codex skill for directing and expanding detailed AI female portrait prompts.
 - [vibe-motion/skills](https://github.com/vibe-motion/skills) | ⭐ 1.7k - Agent skills for Vibe Motion workflows.
@@ -467,6 +475,7 @@ Marketing projects deal with ads, campaign analysis, marketing review, and conte
 - [Boring Marketing Skills](https://github.com/boringmarketer/boring-marketing-skills) | ⭐ 691 - Agent skills for customer research, positioning, landing pages, SEO, ads, email, and local business marketing.
 - [auto-commenter](https://github.com/rokpiy/auto-commenter) | ⭐ 591 - Claude skill for drafting and posting personalized community comments through Playwright-based automation.
 - [marketing-os](https://github.com/Yuzzyuk/marketing-os) | ⭐ 579 - Marketing skill with 14 modules for audits, GEO, copy, hooks, paid ads, email, social media, launches, positioning, pricing, and analytics.
+- [ContentSkills](https://github.com/blotato/contentskills) | ⭐ 331 - Blotato's skills for writing scripts, storyboarding, editing videos, scheduling social posts, and automating direct messages.
 - [openclaw-marketing-skills](https://github.com/davidpc007/openclaw-marketing-skills) | ⭐ 182 - OpenClaw marketing skills for CRO, copywriting, SEO, paid ads, growth, and GTM.
 - [Proven-Viral-Content-System](https://github.com/swaroop2004/Proven-Viral-Content-System) | ⭐ 150 - Skills for researching, brainstorming, and generating viral video content for Instagram, YouTube, X, and TikTok.
 
@@ -496,6 +505,7 @@ Industry projects package domain rules for professional fields where generic cod
 - [resume-tailoring-skill](https://github.com/varunr89/resume-tailoring-skill) | ⭐ 889 - Career-focused Claude Code skill for tailoring resumes to specific roles and job descriptions.
 - [biomate-bioconductor-kb](https://github.com/bioMate-AI/biomate-bioconductor-kb) | ⭐ 791 - BioMate knowledge-base skills for Bioconductor packages, with vignette-grounded workflows and package-specific recipes.
 - [awesome-econ-ai-stuff](https://github.com/meleantonio/awesome-econ-ai-stuff) | ⭐ 676 - Agent skills for economics research, data work, econometrics, and academic writing.
+- [Restaurant AI Skills](https://github.com/heep-ai/restaurant-ai-skills) | ⭐ 287 - Thirteen skills for restaurant operators, from analyzing menu profitability and planning service to drafting group booking proposals and staff briefings.
 - [awp-skill](https://github.com/awp-core/awp-skill) | ⭐ 232 - Agent skill for querying, staking, governing, and monitoring the AWP protocol on EVM chains.
 - [cyber-resume-reviewer-skill](https://github.com/mubix/cyber-resume-reviewer-skill) | ⭐ 191 - Evidence-led resume reviews and job-description tailoring for IT and cybersecurity roles, with exact edits, diagnostic scoring, Markdown reports, and styled PDFs.
 
@@ -554,6 +564,7 @@ Framework projects teach stack-specific conventions for Angular, Next.js, Vue, E
 - [compose-skill](https://github.com/aldefy/compose-skill) | ⭐ 605 - Jetpack Compose skill with AndroidX source-backed guidance for Compose, Material 3, Kotlin, and multiplatform UI work.
 - [angular-skills](https://github.com/analogjs/angular-skills) | ⭐ 586 - Agent Skills for Angular developers.
 - [VueUse Skills](https://github.com/vueuse/skills) | ⭐ 409 - Agent skills for Vue, Nuxt, Vite, Pinia, VueUse, and related frontend development workflows.
+- [NestJS Agent Skills](https://github.com/nestjs/agent-skills) | ⭐ 172 - Official NestJS skills for building and extending applications with current APIs and first-party packages, with recipes for validation, authentication, and event streams.
 
 ## Platform Skills
 
@@ -657,6 +668,7 @@ Skill-builder projects create, install, manage, share, sync, and refine skills a
 - [EvoSkill](https://github.com/sentient-agi/EvoSkill) | ⭐ 952 - Open-source framework that discovers and synthesizes reusable agent skills from failed trajectories to improve coding-agent performance.
 - [SkillSpec](https://github.com/modiqo/skillspec) | ⭐ 944 - CLI for checking skill instructions, writing structured contracts, and reviewing alignment evidence.
 - [self-learning-skills](https://github.com/Kulaxyz/self-learning-skills) | ⭐ 848 - Claude Code skill that captures useful patterns during work and saves them as reusable project skills and rules.
+- [Skills Over MCP](https://github.com/modelcontextprotocol/ext-skills) | ⭐ 847 - Official beta MCP extension specification and schemas for discovering and distributing Agent Skills through the Model Context Protocol.
 - [claude-code-skill-factory](https://github.com/alirezarezvani/claude-code-skill-factory) | ⭐ 810 - Skill factory for generating structured Claude Skills, code agents, slash commands, and LLM prompts.
 - [skillsgate](https://github.com/skillsgate/skillsgate) | ⭐ 778 - Visual skill manager for browsing, installing, and managing AI agent skills across desktop and terminal workflows.
 - [one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) | ⭐ 723 - Meta-skill that builds and improves skill files by capturing corrections, judgment calls, and reusable session patterns.
@@ -749,6 +761,10 @@ No. Star count is a popularity signal, not a safety guarantee. Review the skill�
 Check the skill structure, installation steps, scripts, hooks, dependencies, permissions, agent runtime, and repository activity. Test in a disposable project before granting access to important code or credentials.
 
 ## Changelog
+
+### November 30, 2026
+
+- Added 12 entries for coding, interface design, animation, social publishing, restaurant operations, NestJS development, and skill distribution over MCP.
 
 ### November 24, 2026
 
