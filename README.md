@@ -9,7 +9,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![ScriptByAI](https://img.shields.io/badge/curated%20by-ScriptByAI-0f172a)](https://www.scriptbyai.com/)
 
-A directory of 514 Agent Skills and related tools for Claude Code, Codex, OpenClaw, Hermes Agent, and other compatible AI agents.
+A directory of 521 Agent Skills and related tools for Claude Code, Codex, OpenClaw, Hermes Agent, and other compatible AI agents.
 
 Most entries come from popular public GitHub repositories and are grouped by developer workflow. Stars show public attention, not safety; review scripts, permissions, compatibility, and maintenance before installing any skill.
 
@@ -71,6 +71,7 @@ First-party skill files are the best fit for vendor APIs, model ecosystems, and 
 - [xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx) | ⭐ 202.6k - Anthropic's official skill for opening, editing, cleaning, formatting, charting, and creating spreadsheet files.
 - [Google Agent Skills](https://github.com/google/skills) | ⭐ 25.3k - Agent Skills for Google products and technologies.
 - [gsap-skills](https://github.com/greensock/gsap-skills) | ⭐ 19.3k - Official GSAP guidance for AI coding agents, including best practices, animation patterns, and plugin usage.
+- [Gemini DemoLab](https://github.com/google-gemini/demolab) | ⭐ 6.1k - The Gemini team's collection includes skills for deep research, frontend design, and scroll-driven parallax sites.
 - [gemini-skills](https://github.com/google-gemini/gemini-skills) | ⭐ 5.0k - Skills for the Gemini API, SDK and model/agent interactions.
 - [NVIDIA skills](https://github.com/NVIDIA/skills) | ⭐ 4.2k - Official NVIDIA agent skills for working with NVIDIA tools, docs, and developer workflows.
 - [Browserbase Skills](https://github.com/browserbase/skills) | ⭐ 3.8k - Browserbase's official collection of agent skills to access the web.
@@ -179,8 +180,10 @@ This group is about layout judgment, interface polish, interaction quality, and 
 - [motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | ⭐ 3.9k - LottieFiles motion design skill for timing, easing, choreography, and UI animation judgment.
 - [awesome-design-skills](https://github.com/bergside/awesome-design-skills) | ⭐ 3.8k - Curated design skill files for agentic design tools, Codex, Cursor, Claude Design, and related AI tools.
 - [designer-skills](https://github.com/Owl-Listener/designer-skills) | ⭐ 3.6k - Design-agent skills for stronger UI judgment, visual direction, and product design output.
+- [unslop-anything](https://github.com/erkamyaman/unslop-anything) | ⭐ 3.5k - Reviews mobile apps and websites for generic AI-generated layouts and usability problems, then revises shared components to address its findings.
 - [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) | ⭐ 3.3k - UX/UI design kit with tokens, components, accessibility checks, design systems, and runnable skills for frontend work.
 - [oil-motion](https://github.com/oil-oil/oil-motion) | ⭐ 3.1k - Interactive web-animation skill for designing motion, preparing animation assets, and wiring scroll, pointer, drag, touch, or device-orientation controls.
+- [Ibelick's UI Skills](https://github.com/ibelick/skills) | ⭐ 2.9k - A design skill collection for auditing interfaces, reviewing accessibility, testing live components on a canvas, and creating product films and mockups.
 - [design-motion-principles](https://github.com/kylezantos/design-motion-principles) | ⭐ 1.7k - Motion design skill for interactive components and animation audits, based on practical motion principles from published designers.
 - [material-3-skill](https://github.com/hamen/material-3-skill) | ⭐ 1.6k - Material Design 3 skill for components, design tokens, theming, responsive layout, and compliance review.
 - [juliobsz/skills](https://github.com/juliobsz/skills) | ⭐ 1.5k - Includes /awwwards for building websites from a short brief and /jury for reviewing site design, usability, creativity, and content.
@@ -396,6 +399,7 @@ Visual projects create architecture diagrams, slides, SVGs, Excalidraw boards, a
 - [animate](https://github.com/cth9191/animate) | ⭐ 2.5k - Claude Code skill for procedural canvas animations, with story and storyboard reviews, reference-based styles, music synchronization, and MP4 export.
 - [motion-skills](https://github.com/iart-ai/motion-skills) | ⭐ 2.4k - Motion graphics and video skills for kinetic typography, data visualization, explainers, and short-form clips.
 - [logo-generator-skill](https://github.com/op7418/logo-generator-skill) | ⭐ 2.4k - Professional SVG logo generator with high-end showcase presentations.
+- [pixelcore](https://github.com/xikhar/pixelcore) | ⭐ 2.2k - Creates pixel-art games and animations with a rendering engine, starter scenes, and tools for exporting stills, GIFs, and video.
 - [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) | ⭐ 2.1k - Image, video, 3D, and audio generation skills for Higgsfield AI.
 - [vibe-motion/skills](https://github.com/vibe-motion/skills) | ⭐ 2.1k - Agent skills for Vibe Motion workflows.
 - [papercraft](https://github.com/xikhar/papercraft) | ⭐ 2.0k - Agent skill for building games, interactive scenes, web pages, and animations in a pop-up paper style with folded shapes and layered shadows.
@@ -414,7 +418,9 @@ Visual projects create architecture diagrams, slides, SVGs, Excalidraw boards, a
 - [ppt-image-first](https://github.com/NyxTides/ppt-image-first) | ⭐ 1.2k - Image-first PowerPoint skill for Codex, Claude Code, and OpenCode CLI.
 - [cinematic-skill](https://github.com/Moh4696/cinematic-skill) | ⭐ 1.2k - Builds narrated films from code and ties camera moves over photos, maps, and graphics to the voiceover.
 - [Bolt Slides](https://github.com/stackblitz/bolt-slides) | ⭐ 1.2k - React presentation framework with a bundled agent skill for building responsive, interactive web decks from a prompt.
+- [Inkworks](https://github.com/Moh4696/inkworks-skill) | ⭐ 938 - Builds interactive Three.js explainers that look like engineering drawings, with labeled parts and controls to pause, step through, or scrub a mechanism's motion.
 - [pexo-skills](https://github.com/pexoai/pexo-skills) | ⭐ 839 - Open-source Agent Skills for content creation across images, audio, and video.
+- [make-the-film](https://github.com/JamesDimachkie/make-the-film) | ⭐ 741 - Turns a brief into a short film or motion piece with a custom renderer and synthesized sound synchronized to the picture.
 - [stick-scene](https://github.com/nilbuild/stick-scene) | ⭐ 726 - Draws and animates stick-figure scenes.
 - [clipify](https://github.com/louisedesadeleer/clipify) | ⭐ 709 - Claude Code skill for turning long videos into short social clips with moment selection, reframing, face tracking, and captions.
 - [code-video-showcase](https://github.com/Moessif/code-video-showcase) | ⭐ 585 - Creates music-synced showcase videos with frame-by-frame web graphics, a Python-generated score, and FFmpeg.
@@ -435,7 +441,7 @@ Search-focused projects handle page audits, citability checks, schema review, te
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) | ⭐ 63.5k - Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 - [claude-seo](https://github.com/AgriciDaniel/claude-seo) | ⭐ 33.4k - Universal SEO skill for Claude Code. Comprehensive SEO analysis for any website or business type.
 - [geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) | ⭐ 12.0k - GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports.
-- [open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | ⭐ 10.7k - SEO and GEO skills for keyword research, site audits, rank tracking, backlinks, and AI referral analysis through the Ryze MCP connector.
+- [open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | ⭐ 11.8k - SEO and GEO skills for site audits, keyword research, rank tracking, backlink analysis, and AI referral reports through Ryze's MCP connector.
 - [NotFair](https://github.com/nowork-studio/NotFair) | ⭐ 4.3k - Open-source Claude Code skills for SEO, GEO, Google Ads, Meta Ads.
 - [claude-blog](https://github.com/AgriciDaniel/claude-blog) | ⭐ 2.9k - Blog workflow suite for Claude Code, with sub-skills, agents, ranking checks, and AI citation review.
 - [gtm-engineer-skills](https://github.com/onvoyage-ai/gtm-engineer-skills) | ⭐ 1.4k - AEO and GEO checks for websites, with framework-aware fixes and AI-answer visibility review.
@@ -450,7 +456,7 @@ Marketing projects deal with ads, campaign analysis, marketing review, and conte
 
 - [claude-ads](https://github.com/AgriciDaniel/claude-ads) | ⭐ 11.4k - Comprehensive paid advertising audit & optimization skill for Claude Code.
 - [instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | ⭐ 10.5k - Thirteen Claude skills for Instagram Reels, hook scoring, viral content research, caption reviews, profile audits, weekly planning, and draft humanization.
-- [marketing-skills](https://github.com/irinabuht12-oss/marketing-skills) | ⭐ 8.5k - 48 Claude marketing skills for Google Ads, Meta Ads, SEO, and AI visibility, plus a Ryze MCP connector.
+- [Marketing Engineering Skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | ⭐ 9.3k - Claude skills for paid ad audits, budget planning, SEO, and AI visibility. Run analyses on exported data or connect live account data through Ryze MCP.
 - [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | ⭐ 8.1k - Eleven Claude skills for YouTube scripts, hook scoring, title and thumbnail reviews, transcript-based edit plans, retention analysis, and Shorts selection.
 - [cheat-on-content](https://github.com/XBuilderLAB/cheat-on-content) | ⭐ 7.7k - Skill for treating each post as a calibrated content experiment.
 - [linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | ⭐ 6.3k - LinkedIn skills for drafting posts and comments, analyzing feeds, and planning a publishing cadence in Claude Code and Codex.
@@ -586,6 +592,7 @@ Platform projects are tied to products, ecosystems, devices, and runtimes with t
 - [Swift-Agent-Skills](https://github.com/twostraws/Swift-Agent-Skills) | ⭐ 3.1k - A curated directory of open-source AI agent skills for Swift and Apple platform development.
 - [seedance-prompt-skill](https://github.com/songguoxs/seedance-prompt-skill) | ⭐ 3.0k - Seedance 2.0 prompt-engineering skill for Claude Code, built for ByteDance's **Seedance 2.0** (即梦) video generation platform.
 - [TypeSafe Agent Skills](https://github.com/typesafe-ai/skills) | ⭐ 2.9k - Skill for building TypeSafe System One workflows with typed decisions and probabilities.
+- [Claude Guardian](https://github.com/Claude-Guardian/Claude-Guardian) | ⭐ 2.5k - A Codex skill for troubleshooting Claude access and account issues, with device and network checks and guidance for suspected credential leaks.
 - [agent-skills](https://github.com/WordPress/agent-skills) | ⭐ 2.4k - Expert-level WordPress knowledge for AI coding assistants - blocks, themes, plugins, and best practices.
 - [BAMA](https://github.com/daveebbelaar/bama) | ⭐ 2.0k - Skills for planning, building, optimizing, and testing native macOS apps with Swift and SwiftUI.
 - [keep-codex-fast](https://github.com/vibeforge1111/keep-codex-fast) | ⭐ 1.6k - Backup-first Codex maintenance skill for inspecting local state, preserving handoffs, archiving old sessions, and reducing accumulated local drag.
@@ -759,6 +766,10 @@ No. Star count is a popularity signal, not a safety guarantee. Review the skill�
 Check the skill structure, installation steps, scripts, hooks, dependencies, permissions, agent runtime, and repository activity. Test in a disposable project before granting access to important code or credentials.
 
 ## Changelog
+
+### December 9, 2026
+
+- Added seven entries for Gemini demos, interface design, interactive 3D diagrams, filmmaking, pixel art, and Claude account troubleshooting. Updated the repository links and star counts for two Ryze AI skill collections.
 
 ### November 30, 2026
 
