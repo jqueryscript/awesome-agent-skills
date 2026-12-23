@@ -9,7 +9,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![ScriptByAI](https://img.shields.io/badge/curated%20by-ScriptByAI-0f172a)](https://www.scriptbyai.com/)
 
-A directory of 521 Agent Skills and related tools for Claude Code, Codex, OpenClaw, Hermes Agent, and other compatible AI agents.
+A directory of 532 Agent Skills and related tools for Claude Code, Codex, OpenClaw, Hermes Agent, and other compatible AI agents.
 
 Most entries come from popular public GitHub repositories and are grouped by developer workflow. Stars show public attention, not safety; review scripts, permissions, compatibility, and maintenance before installing any skill.
 
@@ -188,6 +188,7 @@ This group is about layout judgment, interface polish, interaction quality, and 
 - [material-3-skill](https://github.com/hamen/material-3-skill) | ⭐ 1.6k - Material Design 3 skill for components, design tokens, theming, responsive layout, and compliance review.
 - [juliobsz/skills](https://github.com/juliobsz/skills) | ⭐ 1.5k - Includes /awwwards for building websites from a short brief and /jury for reviewing site design, usability, creativity, and content.
 - [better-icons](https://github.com/better-auth/better-icons) | ⭐ 1.5k - Icon search and retrieval skill with a CLI and MCP server, SVG exports, batch retrieval, and support for React, Vue, Svelte, and Solid.
+- [Icon Design](https://github.com/Jaksenc/icon-design) | ⭐ 1,104 - Draws custom icon sets or matches new icons to an app’s existing style in Claude Code, Codex, and Cursor.
 - [antialgorithm](https://github.com/mankidev/antialgorithm) | ⭐ 1.0k - Prompts Claude Code to explore less obvious names, concepts, posters, and interfaces before settling on a direction.
 - [hue](https://github.com/dominikmartn/hue) | ⭐ 971 - Brand-learning design-system skill for Claude Code and Codex, aimed at consistent UI output across product screens.
 - [ui-design-brain](https://github.com/carmahhawwari/ui-design-brain) | ⭐ 913 - UI component knowledge for AI agents, covering layout patterns, best practices, and design-system conventions.
@@ -196,8 +197,12 @@ This group is about layout judgment, interface polish, interaction quality, and 
 - [skill.color-expert](https://github.com/meodai/skill.color-expert) | ⭐ 678 - Color science skill for agents working with color spaces, accessibility contrast, palettes, pigment mixing, and historical color theory.
 - [Craft](https://github.com/diego3g/craft) | ⭐ 530 - Writes a design brief, designs screens and their UI states from your design system, and reviews the results in Paper, Pen, Figma, or HTML.
 - [lazyweb-skill](https://github.com/LazywebHQ/lazyweb-skill) | ⭐ 474 - UI research skills and screenshot references for interface design and critique.
+- [DesignTaste](https://github.com/ethanplusai/designtaste) | ⭐ 382 - Pairs a website design gallery and shareable moodboards with an agent skill and an MCP server.
+- [Immersive Section Skill](https://github.com/DanteboIz420/immersive-section-skill) | ⭐ 280 - Turns a reference image and a design brief into a 3D website section that responds to scrolling.
 - [gridlines](https://github.com/pritamux/gridlines) | ⭐ 268 - Draws vertical guides over an interface to spot misaligned elements and correct padding across sidebars, toolbars, panels, and tables.
+- [No Slop UI](https://github.com/LeoStehlik/no-slop-ui) | ⭐ 244 - Reviews AI-generated interfaces for hard-to-find actions and tables that are difficult to scan.
 - [generate-icons](https://github.com/sergiobanhos/generate-icons) | ⭐ 215 - Draws SVG icon sets that match a project's design tokens and existing icons, with standalone SVGs and components for React, Vue, Svelte, or React Native.
+- [Willphan Skills](https://github.com/willdphan/willphan-skills) | ⭐ 206 - A collection of agent skills for designing interfaces and presenting the finished work.
 - [UX Pilot Frontend Design Skill](https://github.com/uxpilot-ai/frontend-design-skill) | ⭐ 196 - Drafts screens on an editable UX Pilot canvas, then implements the selected designs with the project's components and design tokens. Requires a UX Pilot account.
 - [UberDesigner Studio](https://github.com/bogdan239/uberdesigner-studio) | ⭐ 174 - Claude Code skill with a local visual editor that maps a site into selectable layers and saves edits to text, styles, and animation timing back to source files.
 - [MMForge](https://github.com/EunChae1110/mmforge-platform) | ⭐ 145 - Prototypes interactive game menus and HUD widgets from briefs or screenshots in a local canvas with demo data.
@@ -320,6 +325,7 @@ Research projects gather, compare, and synthesize information before writing, co
 - [research-skills](https://github.com/luwill/research-skills) | ⭐ 894 - Research workflow skills built from common research processes, experience, and repeatable methods.
 - [RigorPilot-Skills](https://github.com/lllllllama/RigorPilot-Skills) | ⭐ 489 - Research-first Agent Skills for deep learning experiments, reproducibility, evidence tracking, and auditable changes.
 - [google-ai-mode-skill](https://github.com/PleasePrompto/google-ai-mode-skill) | ⭐ 294 - Claude Code skill for free Google AI Mode search with citations.
+- [Creator Distill](https://github.com/n4wmachine/creator-distill) | ⭐ 196 - Builds a reusable Markdown knowledge base from a YouTube creator’s channel and updates it as new material appears.
 
 ## Thinking and Reasoning Skills
 
@@ -336,6 +342,7 @@ Reasoning projects give agents structured mental models, dialectic debate, and d
 Productivity and communication skills help agents present work in a clear order, with concise steps and a useful next action.
 
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd) | ⭐ 63.1k - Output-style skill for clear, ADHD-friendly responses that lead with the action, number steps, and avoid unnecessary tangents.
+- [Hinge Skill](https://github.com/deonmenezes/hinge-skillAll) | ⭐ 175 - Drafts Hinge comments and replies in the user’s own voice with Claude Code or Codex.
 
 ## Data Analysis Skills
 
@@ -363,11 +370,12 @@ Visual projects create architecture diagrams, slides, SVGs, Excalidraw boards, a
 - [anatomy](https://github.com/wheresryan22/anatomy) | ⭐ 29.9k - Agent skill for interactive isometric illustrations of machines and technical concepts, with SVG components, optional WebGL effects, and 3D motion.
 - [text-to-cad](https://github.com/earthtojake/text-to-cad) | ⭐ 27.9k - An open source harness for generating CAD models.
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | ⭐ 23.7k - AI video skill for creating cinematic product videos in Remotion with shot recipes, motion previews, and a production template.
+- [Stickman Video Director](https://github.com/doorlessai/stickman-video-director) | ⭐ 13,347 - Agent skill for turning scripts into animated stick-figure videos with narration, captions, and sound effects.
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | ⭐ 12.9k - Local FFmpeg agent skill with 40 tools for video editing, audio cleanup, captions, overlays, rendering, and delivery checks.
 - [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | ⭐ 12.1k - Claude Code skill for generating production-quality SVG+PNG technical diagrams.
+- [Cinetic](https://github.com/Leonxlnx/cinetic) | ⭐ 11,350 - Uses code to produce animated launch films and motion graphics with a coding agent.
 - [drawio-skill](https://github.com/Agents365-ai/drawio-skill) | ⭐ 11.1k - Generate draw.io diagrams from natural language — 6 presets, vision self-check + up to 5-round refinement, codebase-to-diagram, 10,000+ official shapes & 321 AI/LLM brand logos.
 - [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | ⭐ 9.3k - HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations.
-- [Stickman Video Director](https://github.com/kaomei/stickman-video-director) | ⭐ 9.2k - Agent skill for turning scripts into animated stick-figure videos with narration, captions, and sound effects.
 - [remotion-dev/skills](https://github.com/remotion-dev/skills) | ⭐ 8.4k - Remotion-maintained skills for creating React videos, animations, captions, and map sequences, previewing compositions, and rendering video or still images.
 - [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) | ⭐ 8.3k - Claude Code / Codex skill for Xiaohongshu carousels and WeChat 21:9 + 1:1 artwork pairs.
 - [codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill) | ⭐ 8.3k - Codex skill for creating HTML presentation decks and slide-style visual documents.
@@ -393,6 +401,7 @@ Visual projects create architecture diagrams, slides, SVGs, Excalidraw boards, a
 - [reanimate](https://github.com/NiazMorshed2007/reanimate) | ⭐ 2.9k - Claude Code skill for recreating animations from websites, recordings, GIFs, and Lottie files, with frame-by-frame timing and visual comparisons.
 - [pixel2motion](https://github.com/nolangz/pixel2motion) | ⭐ 2.7k - Codex and Claude skill for turning raster logos into SVG logo animations, HTML motion demos, and GIF/video previews.
 - [mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) | ⭐ 2.7k - MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.
+- [Visualize](https://github.com/Aaryan1524/Visualize) | ⭐ 2,643 - Turns a short prompt into a step-by-step visual lesson with narration, model-checked figures, and prediction exercises.
 - [dream-loop](https://github.com/achimala/dream-loop) | ⭐ 2.6k - Agent skill for building games, apps, and scenes through image-generated targets, screenshot comparison, and iterative refinement.
 - [Motion Prompt](https://github.com/showheyohtaki/motion-prompt) | ⭐ 2.6k - A multilingual prompt reference with animated examples for motion graphics, camera moves, and web effects.
 - [story-to-handdrawn-video](https://github.com/gnipbao/story-to-handdrawn-video) | ⭐ 2.6k - Agent skill for turning Chinese story copy or ordered images into a silent hand-drawn diary-comic animation.
@@ -407,6 +416,7 @@ Visual projects create architecture diagrams, slides, SVGs, Excalidraw boards, a
 - [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | ⭐ 1.9k - Creates launch films, product promos, and kinetic typography from a brand or website, with local HTML rendering and frame-by-frame checks.
 - [female-portrait-director](https://github.com/liyue-aigc/female-portrait-director) | ⭐ 1.8k - Modular Codex skill for directing and expanding detailed AI female portrait prompts.
 - [academic-pptx-skill](https://github.com/Gabberflast/academic-pptx-skill) | ⭐ 1.7k - Claude skill for academic presentations such as conference talks, seminar slides, thesis defenses, and grant briefings.
+- [NB3 Pixel Character Craft](https://github.com/cayden970207/nb3-pixel-character-craft) | ⭐ 1,602 - Creates pixel-art game characters with Nano Banana 3 and assembles directional sprite sheets for isometric and top-down games.
 - [Pretty-mermaid-skills](https://github.com/imxv/Pretty-mermaid-skills) | ⭐ 1.6k - To provide AI with Mermaid chart rendering capability, supporting both SVG and ASCII output formats
 - [Pireel](https://github.com/pireel/pireel) | ⭐ 1.5k - Open-source browser video editor for talking-head footage, with an MCP-connected agent plugin for editing, captions, graphics, preview, and export.
 - [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | ⭐ 1.5k - Six Claude Code skills for animated reels, including cartoon explainers, stick figures, line art, map routes, exploded views, and line graphs.
@@ -430,6 +440,7 @@ Visual projects create architecture diagrams, slides, SVGs, Excalidraw boards, a
 - [system-atlas](https://github.com/inkboard/system-atlas) | ⭐ 473 - Agent skill that turns architecture discussions into an interactive isometric map and a generated SYSTEM.md from one data file.
 - [product-film-skill](https://github.com/Rieranthony/product-film-skill) | ⭐ 428 - Claude Code skill for producing product films with Remotion, using a project's design system, components, and brand assets.
 - [motion2code](https://github.com/lovisdotio/motion2code) | ⭐ 367 - Agent skill for rebuilding motion-design videos as editable SVG and GSAP animations, with loop checks and side-by-side frame comparisons.
+- [Draw.io Design](https://github.com/MitchStares/drawio-design) | ⭐ 293 - Creates editable draw.io diagrams with brand profiles, diagram checks, and a command-line export tool.
 - [gpt-image-skill](https://github.com/GENEXIS-AI/gpt-image-skill) | ⭐ 192 - Image generation and editing skill for Codex, Claude Code, and compatible local agents using a ChatGPT subscription.
 - [nano-image-generator-skill](https://github.com/lxfater/nano-image-generator-skill) | ⭐ 129 - A Claude Code skill for image generation using Gemini 3 Pro Preview.
 - [Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) | ⭐ 55 - Multi-modal Generative Media Skills for AI Agents (Claude Code, Cursor, Gemini CLI).
@@ -766,6 +777,10 @@ No. Star count is a popularity signal, not a safety guarantee. Review the skill�
 Check the skill structure, installation steps, scripts, hooks, dependencies, permissions, agent runtime, and repository activity. Test in a disposable project before granting access to important code or credentials.
 
 ## Changelog
+
+### December 24, 2026
+
+- Added 11 skills for interface design, visual production, creator research, and communication. Updated the Stickman Video Director repository link and star count.
 
 ### December 9, 2026
 
