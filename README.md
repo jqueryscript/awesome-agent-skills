@@ -92,6 +92,7 @@ First-party skill files are the best fit for vendor APIs, model ecosystems, and 
 - [BFL Agent Skills](https://docs.bfl.ai/api_integration/skills_integration) - Reusable capabilities that teach AI agents how to work with FLUX models.
 - [Firecrawl Skills](https://docs.firecrawl.dev/sdks/cli) - An easy way for AI agents such as Claude Code, Antigravity and OpenCode to use Firecrawl through the CLI.
 - [Manus Skills](https://manus.im/blog/manus-skills) - Manus' official agent skills.
+- [mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills) | ⭐ 128 - Mint's official MIT-licensed skills for building, inspecting, and debugging browser-based Three.js 3D apps, GLB viewers, and 3D asset workflows with Mint MCP.
 
 ## Skill Collections
 
