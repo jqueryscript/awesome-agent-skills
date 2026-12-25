@@ -494,6 +494,7 @@ Marketing projects deal with ads, campaign analysis, marketing review, and conte
 - [ContentSkills](https://github.com/blotato/contentskills) | ⭐ 332 - Blotato's skills for writing scripts, storyboarding, editing videos, scheduling social posts, and automating direct messages.
 - [openclaw-marketing-skills](https://github.com/davidpc007/openclaw-marketing-skills) | ⭐ 183 - OpenClaw marketing skills for CRO, copywriting, SEO, paid ads, growth, and GTM.
 - [Proven-Viral-Content-System](https://github.com/swaroop2004/Proven-Viral-Content-System) | ⭐ 150 - Skills for researching, brainstorming, and generating viral video content for Instagram, YouTube, X, and TikTok.
+- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) | ⭐ 1 - GTM skills for Claude, ChatGPT and Cursor: build B2B prospect lists, enrich and verify contacts, research accounts and keep CRM records clean.
 
 ## Industry Skills
 
