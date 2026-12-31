@@ -9,7 +9,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![ScriptByAI](https://img.shields.io/badge/curated%20by-ScriptByAI-0f172a)](https://www.scriptbyai.com/)
 
-A directory of 532 Agent Skills and related tools for Claude Code, Codex, OpenClaw, Hermes Agent, and other compatible AI agents.
+A directory of 533 Agent Skills and related tools for Claude Code, Codex, OpenClaw, Hermes Agent, and other compatible AI agents.
 
 Most entries come from popular public GitHub repositories and are grouped by developer workflow. Stars show public attention, not safety; review scripts, permissions, compatibility, and maintenance before installing any skill.
 
@@ -524,6 +524,7 @@ Industry projects package domain rules for professional fields where generic cod
 - [Restaurant AI Skills](https://github.com/heep-ai/restaurant-ai-skills) | ⭐ 287 - Thirteen skills for restaurant operators, from analyzing menu profitability and planning service to drafting group booking proposals and staff briefings.
 - [awp-skill](https://github.com/awp-core/awp-skill) | ⭐ 232 - Agent skill for querying, staking, governing, and monitoring the AWP protocol on EVM chains.
 - [cyber-resume-reviewer-skill](https://github.com/mubix/cyber-resume-reviewer-skill) | ⭐ 192 - Evidence-led resume reviews and job-description tailoring for IT and cybersecurity roles, with exact edits, diagnostic scoring, Markdown reports, and styled PDFs.
+- [Linnex Contract Compare](https://github.com/zamb124/linnex-skills) | ⭐ 0 - Compares a contract clause with a dated project decision and cites both sources using Linnex MCP.
 
 ## Model Training and Inference Skills
 
